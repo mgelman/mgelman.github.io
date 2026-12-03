@@ -1,0 +1,11 @@
+cv/*.aux
+cv/*.log
+cv/*.out
+cv/*.synctex.gz
+cv/*.fls
+cv/*.fdb_latexmk
+
+# Local notes for Claude; not published
+CLAUDE.md
+cv/*.tex
+.claude/
